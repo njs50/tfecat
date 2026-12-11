@@ -66,5 +66,5 @@ docker buildx build -t tfecat .
 ```
 docker stop tfecat
 docker rm tfecat
-docker run -p 49160:3000 -d -it --name=tfecat --restart=always tfecat
+docker run -p 49160:3000 --network public-net -d -it --name=tfecat --restart=always tfecat
 ```
